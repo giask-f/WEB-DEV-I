@@ -9,6 +9,26 @@
 
 <body>
     <h1>Maak je afspraak.</h1>
+    <form action="mailto:freya.goffin@student.hogent.be" method="post" enctype="text/plain">
+        <div>
+            <label>Datum:
+                <input type="date" name="datum" required/>
+            </label>
+        </div>
+        <div>
+            <label>Tijd:
+                <input type="time" name="tijd" required/>
+            </label>
+        </div>
+        <div>
+            <label>Reden afspraak: <br>
+                <textarea name="reden" cols="60" rows="5" placeholder="Geef hier de reden voor je afspraak in..."></textarea>
+            </label>
+        </div>
+        <div>
+            <input type="submit" value="Maak afspraak"/>
+        </div>
+    </form>
     
 </body>
 

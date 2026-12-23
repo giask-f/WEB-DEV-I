@@ -9,7 +9,42 @@
 
 <body>
     <h1>Registreer.</h1>
-    
+    <form action="mailto:freya.goffin@student.hogent.be" method="post" enctype="text/plain">
+        <div>
+            <label>Naam:
+                <input type="text" name="naam" required>
+            </label>
+        </div>
+        <div>
+            <label>Voornaam:
+                <input type="text" name="voornaam" required>
+            </label>
+        </div>
+        <div>
+            <label>E-mail:
+                <input type="email" name="email" required>
+            </label>
+        </div>
+        <div>
+            <label>Geboortedatum:
+                <input type="date" name="datum">
+            </label>
+        </div>
+        <div>
+            <label>Abonneren op nieuwsbrief: 
+                <input type="checkbox" name="nieuwsbrief" checked>
+            </label>
+        </div>
+        <div>
+            <label>Ik ga akkoord met het privacybeleid: 
+                <input type="checkbox" name="privacybeleid" required>
+            </label>
+        </div>
+        <div>
+            <input type="submit" value="Registreer">
+            <input type="reset" value="Clear">
+        </div>
+    </form>
 </body>
 
 </html>

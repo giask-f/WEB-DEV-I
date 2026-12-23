@@ -10,6 +10,24 @@
 <body>
     <h1>Favoriete kleur - getal. Score.</h1>
     
+    <form action="mailto:freya.goffin@student.hogent.be" method="post" enctype="text/plain">
+        <div>
+            <label>Kies je favoriete kleur:
+                <input type="color" name="kleur" value="#ff0000">
+            </label>
+        </div>
+        <div>
+            <label>Kies je favoriete getal:
+                <input type="number" name="getal" value="13" min="0" required>
+            </label>
+        </div>
+        <div>
+            <label>Geef een score voor Web Development I:
+                <input id="score" type="range" value="15" min="0" max="20" step="1" name="score">
+                <output id="showScore"></output>
+            </label>
+        </div>
+    </form>
 
     
     <script src="js/slider.js"></script>

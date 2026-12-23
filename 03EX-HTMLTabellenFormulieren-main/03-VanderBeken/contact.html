@@ -7,7 +7,7 @@
       content="width=device-width,initial-scale=1.0,user-scalable=yes"
     />
     <title>Schilderwerken Vander Beken</title>
-    <!-- <link href="css/main.css" rel="stylesheet" /> -->
+    <link href="css/main.css" rel="stylesheet"
     
   </head>
 
@@ -38,6 +38,45 @@
       <p>
         Wij zijn op het bovenstaande adres bereikbaar op de onderstaande ogenblikken
       </p>
+      <br>
+      <table>
+        <thead>
+          <th></th>
+          <th>Voormiddag</th>
+          <th>Namiddag</th>
+        </thead>
+        <tbody>
+          <tr>
+            <th>Maandag</th>
+            <td colspan="2">10h00 - 15h00</td>
+          </tr>
+          <tr>
+            <th>Dinsdag</th>
+            <td>10h00 - 12h00</td>
+            <td>Gesloten</td>
+          </tr>
+          <tr>
+            <th>Woensdag</th>
+            <td>Gesloten</td>
+            <td>14h00 - 16h00</td>
+          </tr>
+          <tr>
+            <th>Donderdag</th>
+            <td rowspan="2">10h00 - 12h00</td>
+            <td rowspan="2">15h00 - 17h00</td>
+          </tr>
+          <tr>
+            <th>Vrijdag</th>
+          </tr>
+          <tr>
+            <th>Zaterdag</th>
+            <td rowspan="2" colspan="2">Gesloten</td>
+          </tr>
+          <tr>
+            <th>Zondag</th>
+          </tr>
+        </tbody>
+      </table>
       
 
       <h1>Maak een afspraak</h1>
@@ -45,6 +84,8 @@
         Vul volgend formulier in om een afspraak te maken (Naam - email -
         telefoon zijn verplicht)
       </p>
+
+      <form action="afspraak.php" method="post" enctype="application/x-www-form-urlencoded"></form>
       
     </main>
 
