@@ -27,10 +27,30 @@ body {
 
 table {
   border-collapse: collapse;
+  color:#4a4a4d;
 
+}
+
+thead{
+  background-color: #395870;
+  color:white;
+  font-size: 11px;
 }
 
 th, td {
   border: 1px solid #cecfd5;
   padding: 10px 15px;
+}
+
+tbody tr:nth-child(even){
+  background: #f0f0f2;
+}
+
+table strong{
+  color: #395870;
+}
+
+table span{
+  color: #7c7c80;
+  font-size: 12px;
 }
