@@ -4,11 +4,16 @@
 als fallback een gepaste generieke font family.
 Zorg ervoor dat de achtergrond van de pagina de kleur lightgray krijgt. */
 
+<<<<<<< HEAD
 body {
     font-family: Courier, monospace;
     background-color: lightgray;
 }
 
+=======
+
+ 
+>>>>>>> 5f875bdcd19b5b3414416c1c880060d37b103f88
 
 
 

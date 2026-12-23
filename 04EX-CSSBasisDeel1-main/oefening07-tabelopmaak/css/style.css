@@ -7,9 +7,36 @@ body {
 
 table {
   border-collapse: collapse;
+
 }
 
 th, td {
   border: 1px solid black;
   padding: 3px 10px;
 }
+
+tr:first-child{
+  background-color: black;
+  color:white;
+}
+
+tr:nth-child(2){
+  background-color: lightgreen;
+}
+
+tr:nth-child(3){
+  background-color: lightyellow;
+}
+
+tr:nth-child(4){
+  background-color: lightgray;
+}
+
+table td:first-of-type {
+    inline-size: 150px;
+}
+
+table td:last-of-type {
+    inline-size: 300px;
+}
+
