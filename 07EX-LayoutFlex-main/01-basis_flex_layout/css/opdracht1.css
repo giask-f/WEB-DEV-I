@@ -14,3 +14,8 @@ html {
 }
 
 /* Plaats je oplossing hieronder */
+
+.flex-container{
+  display:block flex;
+  flex-direction: row-reverse;
+}

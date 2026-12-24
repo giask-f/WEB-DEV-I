@@ -7,6 +7,10 @@ nav {
 }
 nav ul {
   border: 1px solid #000;
+  list-style-type: none;
+  padding:0;
+  margin:0;
+  display:block flex;
 }
 nav a {
   text-decoration: none;
@@ -18,4 +22,20 @@ nav a {
   display: block;
   padding: 10px;
   margin: 10px;
+}
+
+#nav1 ul{
+  justify-content: space-between;
+}
+
+#nav2 li{
+  flex:auto;
+}
+
+#nav3 li{
+  flex: 1;
+}
+
+#nav4 li:nth-child(3){
+  margin-inline-end: auto;
 }

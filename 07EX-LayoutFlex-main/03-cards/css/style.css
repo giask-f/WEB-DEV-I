@@ -19,4 +19,17 @@ body {
 }
 
 /* Plaats je oplossing hieronder */
+.cards{
+  display:block flex;
+  column-gap: 5px;
+}
+
+.card{
+  display:block flex;
+  flex-direction: column;
+}
+
+.card footer{
+  margin-block-start: auto;
+}
 

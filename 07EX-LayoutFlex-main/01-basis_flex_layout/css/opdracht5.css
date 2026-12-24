@@ -14,3 +14,15 @@ html {
 }
 
 /* Plaats je oplossing hieronder */
+.flex-container{
+  display: block flex;
+
+}
+
+#item1, #item5{
+  flex:2;
+}
+
+#item2, #item3, #item4{
+  flex:1;
+}
