@@ -1,13 +1,18 @@
 /* import Google font Roboto */
 /* ************************* */
 @import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,700;1,400&display=swap');
-
+@import url(normalize.css);
 /* Algemeen */
 /* ******** */
+
+*{
+  box-sizing: border-box;
+}
 
 body {
   font-family: 'Roboto', sans-serif;
   color: #111;
+  background-color: #525252;
 }
 
 /* Stel de regelhoogte voor de paragrafen en de lijsten in op 1.5.
@@ -31,6 +36,11 @@ nav {
 footer {
   background-color: #ed1c24;
   color: white;
+}
+
+header,
+main {
+  background-color: #fff;
 }
 
 /* algemene opmaak voor de hyperlinks:
@@ -63,6 +73,7 @@ nav {
 nav ul {
   /* bullets verwijderen */
   list-style-type: none;
+  
 }
 
 nav a {
@@ -79,6 +90,45 @@ nav .current {
 
 /* Page Layout */
 /**************/
+header, main, footer{
+  padding-left:15px;
+  padding-right: 15px;
+}
+
+header {
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+footer p {
+  margin-top: 0.5em;
+  margin-bottom: 0.5em;
+}
+
+.container{
+  display:  grid;
+  grid-template-columns: 20ch 1fr;
+  max-width: 960px;
+  margin: 0 auto;
+  gap: 3px;
+  background-color: grey;
+  grid-template-areas:
+  "header header"
+  "nav main"
+  "nav main"
+  "footer footer";
+}
+header{
+  grid-area:header;
+}
+nav{
+  grid-area: nav;
+}
+main{
+  grid-area: main;
+}
+footer{
+  grid-area: footer;
+}
 
 
 
@@ -124,4 +174,15 @@ input[type='submit'] {
   font-size: 1.2em;
   background-color: #424242;
   color: white;
+}
+
+#over_ons {
+  display: grid;
+  padding-right: 20px;
+  grid-template-columns: 1fr min-content;
+  gap: 10px;
+}
+#over_ons aside {
+  border-left: 1px grey solid;
+  padding: 0 7px;
 }

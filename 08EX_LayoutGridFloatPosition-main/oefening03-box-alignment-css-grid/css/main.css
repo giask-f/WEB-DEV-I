@@ -13,5 +13,28 @@
 }
 
 /* Plaats je oplossing hieronder */
+.grid-container{
+  display:block grid;
+  grid-template-columns: repeat(3,1fr);
+
+}
+
+p{
+  padding:0;
+  margin:0;
+}
+
+#grid1{
+  align-items: center;
+  justify-items: start;
+}
+
+#grid2{
+  justify-items: end;
+}
+#grid2 > p:last-of-type{
+  justify-self: start;
+  align-self: center;
+}
 
 
