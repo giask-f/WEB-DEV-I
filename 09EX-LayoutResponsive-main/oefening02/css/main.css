@@ -16,36 +16,51 @@ nav {
   gap: 10px;
   grid-template-columns: auto 1fr;
   grid-template-rows: auto 1fr;
+  grid-template-areas: 
+  "header board"
+  "stats board"
+  "score ctrls";
+  @media screen and (orientation: portrait) {
+    grid-template-areas: 
+    "header stats"
+    "score stats"
+    "board board"
+    "ctrls ctrls";
+  }
+  @media screen and (max-width: 500px) {
+    grid-template-areas:
+    "header score"
+    "board board"
+    "ctrls ctrls";
+  }
 }
 
 header {
-  grid-column: 1;
-  grid-row: 1;
+  grid-area: header;
 }
 
 #score {
-  grid-column: 1;
-  grid-row: 3;
+  grid-area:score;
   display: block grid;
   align-items: center;
   justify-items: center;
 }
 
 #stats {
-  grid-column: 1;
-  grid-row: 2;
+  grid-area:stats;
   align-self: start;
+  @media screen and (max-width: 500px) {
+    display: none;
+  }
 }
 
 /* Board */
 main {
-  grid-column: 2;
-  grid-row: 1 / span 2;
+  grid-area:board;
 }
 
 /* Controls */
 nav {
-  grid-column: 2;
-  grid-row: 3;
+  grid-area:ctrls;
   justify-self: center;
 }

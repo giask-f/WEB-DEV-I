@@ -82,4 +82,30 @@ footer nav div ul {
 .box2,
 .box3 {
   display: none;
+
+}
+
+@media (min-width:720px) {
+  .box2 {
+    display: block;
+    text-align: center;
+  }
+}
+
+@media (min-width:1024px) {
+
+  .box1,
+  .box2,
+  .box3,
+  .box4 {
+    text-align: center;
+  }
+
+  .box3{
+    display:block;
+  }
+
+  .fotos>* {
+  flex: 1 0 25%;
+}
 }

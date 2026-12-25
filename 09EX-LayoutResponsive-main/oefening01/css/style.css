@@ -4,6 +4,10 @@ body {
     font-size: 1.2em;
     font-family: 'Calibri', 'Trebuchet MS', sans-serif;
     background-color: honeydew;
+    @media screen and (orientation: landscape) {
+        background-color: orangered;        
+        color: white;
+    }
 }
 
 p {
@@ -11,5 +15,24 @@ p {
 }
 
 #grootte::before {
-    content: "mobiel ";
+    
+    @media screen and (max-width:1199px) {
+        content: "groot ";
+    }
+    
+    @media  screen and (max-width:1023px) {
+        content: "klein ";
+    }
+    
+    @media  screen and (max-width:767px) {
+        content: "tablet ";
+    }
+    @media screen and (max-width:479px){
+        content: "mobiel ";
+    }
+
+    @media screen and (min-width: 1200px){
+        content: "extra groot "
+    }
+    
 }
