@@ -10,4 +10,12 @@ button {
   font-size: large;        
   background-color: rebeccapurple;
   color: white;
+  animation: slide 3s 1s forwards reverse;
+  transform: translate(-150px, -250px);
+}
+
+@keyframes slide {
+  0%{transform:translate(0,0);}
+  50%{transform:translate(100px, 0);}
+  100%{transform:translate(-200px,-200px);}
 }
